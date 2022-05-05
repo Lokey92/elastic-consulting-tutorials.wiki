@@ -41,8 +41,7 @@ The Elastic Security app contains the following pages that enable analysts to vi
 - [Host isolation exceptions](https://www.elastic.co/guide/en/security/current/host-isolation-exceptions.html) - Allows you to specify IP addresses that allow communication with isolated hosts, even when blocked from the rest of your network
 
 ### [[1.3]](https://github.com/elastic/detection-rules) - Detection Rules
-
-https://www.elastic.co/guide/en/security/current/rules-ui-management.html#enable-detection-rules
+TBD, might move to separate article.
 
 ## [[2]](https://www.elastic.co/guide/en/fleet/current/fleet-overview.html) - Elastic Agent
 Elastic Agent is a single, unified agent that you deploy to hosts or containers to collect data and send it to the Elastic Stack. Behind the scenes, Elastic Agent runs the Beats shippers or Elastic Endpoint required for your configuration.
@@ -61,13 +60,6 @@ Within an Elastic Agent policy is a set of individual integration policies. Thes
 If you have some familiarity with our Beats products, each of our Beat solutions (Filebeat, Metricbeat, Heartbeat, Packetbeat, etc.) come with preconfigured modules. Each of these modules is designed to provide a way of ingesting a particular dataset. For example, Filebeat has a Cisco module that allows a user to directly ingest logs from a Cisco firewall. Beats are lightweight log shippers designed to quickly pick up and move data to an Elasticsearch cluster for search. 
 
 For someone just starting out, getting these modules to ship logs can be a bit of a hassle when it comes down to it. Not only does a user have to install and configure their Beat instance, they have to configure the module as well along with establishing proper permissions to ship logs to the stack. For SOC analysts this can go too far into the weeds when they want to run threat hunting exercises.
-
-https://www.elastic.co/training/elastic-security-quick-start
-
-https://www.youtube.com/watch?v=SUYpkF_j4Ug&list=PLhLSfisesZIu91mWjY4ZXNqOfwlnnOi2U
-
-https://www.elastic.co/guide/en/fleet/current/elastic-agent-installation.html#:~:text=Elastic%20Agent%20is%20a%20single,Endpoint%20required%20for%20your%20configuration.
-
 
 ## [[3]](https://attack.mitre.org/) - MITRE ATT&CK®
 MITRE ATT&CK® is a globally-accessible knowledge base of adversary tactics and techniques based on real-world observations. The ATT&CK knowledge base is used as a foundation for the development of specific threat models and methodologies in the private sector, in government, and in the cybersecurity product and service community.
@@ -145,6 +137,15 @@ CALDERA is extremely useful to run real-world threats on a host protected by our
 |  |  | 
 
 
+## [[5]]() - Construction Zone
+ 
+https://www.elastic.co/training/elastic-security-quick-start
+
+https://www.youtube.com/watch?v=SUYpkF_j4Ug&list=PLhLSfisesZIu91mWjY4ZXNqOfwlnnOi2U
+
+https://www.elastic.co/guide/en/fleet/current/elastic-agent-installation.html#:~:text=Elastic%20Agent%20is%20a%20single,Endpoint%20required%20for%20your%20configuration.
+
+https://www.elastic.co/guide/en/security/current/rules-ui-management.html#enable-detection-rules
 
 https://attack.mitre.org/
 https://github.com/mitre/caldera
