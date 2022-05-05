@@ -135,6 +135,17 @@ CALDERA is extremely useful to run real-world threats on a host protected by our
 > 
 ***
 
+## [[4]]() - Terms Glossary 
+| Term | Definition |
+| --- |  --- |
+|  |  | 
+| [SIEM](https://csrc.nist.gov/glossary/term/security_information_and_event_management_tool) | Security Information and Event Management (SIEM) is an application that provides the ability to gather security data from information system components and present that data as actionable information via a single interface. |
+| [TTP](https://csrc.nist.gov/glossary/term/Tactics_Techniques_and_Procedures) | Tactics, Techniques, and Procedures (TTPs) are behaviors of an actor. A tactic is the highest-level description of this behavior, while techniques give a more detailed description of behavior in the context of a tactic, and procedures an even lower-level, highly detailed description in the context of a technique. | 
+|  |  | 
+|  |  | 
+
+
+
 https://attack.mitre.org/
 https://github.com/mitre/caldera
 https://www.mitre.org/research/technology-transfer/open-source-software/caldera%E2%84%A2
