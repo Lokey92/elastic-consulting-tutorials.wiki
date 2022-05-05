@@ -1,7 +1,4 @@
-### TODO: Create categories and link them to the home page.
-
-
-Welcome to the Elastic Consulting tutorials wiki! This repo is designed to provide in-depth tutorials on features in Elastic products & services.
+Welcome to Lokey's Elastic Consulting tutorials wiki! This repo is designed to provide in-depth tutorials on features in Elastic products & services based on customer requests. 
 
 # Categories
 ## Kibana
