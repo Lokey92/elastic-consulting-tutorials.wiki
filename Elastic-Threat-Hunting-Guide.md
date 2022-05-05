@@ -1,11 +1,8 @@
-
-This document is intended to cover and explain basic threat hunting in Elastic Security for new and seasoned SOC analysts. It will outline the methodology on these five key points:
+This document is intended to cover and explain basic threat hunting in Elastic Security for new and seasoned SOC analysts. It will outline the methodology on these key points:
 
 1. Elastic Security
 2. Elastic Agent
-3. MITRE 
-4. Security Concepts
-
+3. MITRE
 
 ## [[1]](https://www.elastic.co/guide/en/security/current/es-overview.html#es-overview) - Elastic Security
 Elastic Security combines SIEM threat detection features with endpoint prevention and response capabilities in one solution. These analytical and protection capabilities, leveraged by the speed and extensibility of Elasticsearch, enable analysts to defend their organization from threats before damage and loss occur.
