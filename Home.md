@@ -2,7 +2,7 @@ Welcome to Lokey's Elastic Consulting tutorials wiki! This repo is designed to p
 
 # Categories
 ## Elastic Security
-### [Threat Hunting Guide](https://github.com/Lokey92/elastic-consulting-tutorials/wiki/Elastic-Threat-Hunting-Guide)
+### [Threat Hunting Guide](https://github.com/Lokey92/elastic-consulting-tutorials/wiki/Elastic-Threat-Hunting-Overview)
 Outlines and provides references for fundamental aspects of our Limitless XDR platform. 
 
 ## Kibana
